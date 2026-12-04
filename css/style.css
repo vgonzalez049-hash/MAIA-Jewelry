@@ -1,0 +1,164 @@
+/* ==================================================== */
+/*                  HOJA DE ESTILOS                     */
+/* ==================================================== */
+
+/* ==========Nombre: Valentina González Maya=========== */
+
+/*Reset del estilo y html*/
+
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+/*Colores del estilo para mi desarrollo */
+
+:root {
+  --vino-borgona: #2B121C;
+  --ciruela-oscuro: #3D1B29;
+  --oro-rosa-suave: #E3B5A4;
+  --oro-antiguo: #B88B4A;
+  --alabastro-calido: #FAF4F0;
+  --malva-empolvado: #C9A9B2;
+}
+
+/*Configuración del Body y barra de navegación */
+
+body {
+  min-width: 320px;
+  background:#2B121C;
+  color:  #FAF4F0;
+ font-family: "Merriweather", serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+
+/* Los enlaces heredan el color y no muestran subrayado por defecto. */
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+
+button {
+  font: inherit;
+}
+
+/* --------Encabezado --------*/
+
+.site-header {
+  width: 100%;
+  min-height: 84px;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  z-index: 20;
+  background:#2B121C;
+}
+
+
+/* Logo tipográfico editable desde el HTML. */
+.site-logo {
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+
+.site-logo span {
+  font-weight: 400;
+}
+
+
+.main-nav {
+  display: flex;
+  align-items: center;
+  gap: clamp(22px, 3vw, 48px);
+}
+
+
+.main-nav__link {
+  color:  #FAF4F0;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  transition: color 250ms ease;
+}
+
+
+.main-nav__link:hover,
+.main-nav__link:focus-visible {
+  color: #ffffff;
+}
+
+
+/* Botón hamburguesa: se muestra solo en móvil. */
+.menu-toggle {
+  width: 42px;
+  height: 42px;
+  border: 1px solid #3a3a3a;
+  border-radius: 50%;
+  background: transparent;
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  cursor: pointer;
+}
+
+
+.menu-toggle__line {
+  width: 16px;
+  height: 1px;
+  background: #ffffff;
+  transition: transform 200ms ease;
+}
+
+
+.menu-toggle.is-open .menu-toggle__line:first-child {
+  transform: translateY(3px) rotate(45deg);
+}
+
+
+.menu-toggle.is-open .menu-toggle__line:last-child {
+  transform: translateY(-3px) rotate(-45deg);
+}
+
+
+.mobile-nav {
+  position: absolute;
+  top: 84px;
+  right: var(--page-gutter);
+  z-index: 30;
+  min-width: 180px;
+  padding: 18px;
+  background: #1a1a1a;
+  border: 1px solid #353535;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+
+.mobile-nav[hidden] {
+  display: none;
+}
+
+
+.mobile-nav a {
+  color: #ffffff;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
