@@ -35,7 +35,7 @@ body {
   min-width: 320px;
   background:#2B121C;
   color:  #FAF4F0;
- font-family: "Merriweather", serif;
+ font-family: "Merienda", cursive;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -62,7 +62,7 @@ button {
   justify-content: space-between;
   position: relative;
   z-index: 20;
-  background:#2B121C;
+  background:#3D1B29;
 }
 
 
@@ -98,7 +98,7 @@ button {
 
 .main-nav__link:hover,
 .main-nav__link:focus-visible {
-  color: #ffffff;
+  color:#fbe9ff;
 }
 
 
