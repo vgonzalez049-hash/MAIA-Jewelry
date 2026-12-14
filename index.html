@@ -36,15 +36,14 @@
 
     <!-- boton para el caarro de compras-->
    <div class="carro-box">
-      <a class="cart-trigger" aria-label="carro-fav">
-          <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>
-          <span class="cart-trigger__count" id="cart-count">0</span>
-                 <!-- boton para los favoritos -->
-    <button class="favoritos" id="favoritos" type="button" aria-label="lista de favoritos">
-          <i class="fa-solid fa-heart" aria-hidden="true"></i>
-        </button>
-       </a>
-</div>
+      <button class="cart-trigger" id="cart-trigger" type="button" aria-label="Abrir carrito" aria-controls="cart-drawer" aria-expanded="false">
+        <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>
+        <span class="cart-trigger__count" id="cart-count">0</span>
+      </button>
+      <button class="favoritos" id="favoritos" type="button" aria-label="Lista de favoritos">
+        <i class="fa-solid fa-heart" aria-hidden="true"></i>
+      </button>
+    </div>
 
 
     <!-- Botón del menú para pantallas pequeñas -->
@@ -67,7 +66,7 @@
 
 <main id="inicio-hero">
     <!--inicio de la sección del casrrusel-->
-<section id="accesorios" class="carousel-section container">
+<section id="coleccion" class="carousel-section container">
       <h2>Alta Joyería </h2>
 
 
@@ -98,41 +97,57 @@
     
 
 
+        </div>
         <button class="carousel-btn prev" id="carouselPrev" aria-label="Anterior">&#10094;</button>
         <button class="carousel-btn next" id="carouselNext" aria-label="Siguiente">&#10095;</button>
 
 
         <div class="carousel-dots" id="carouselDots"></div>
-     
+      </div>
     </section>
 
 <!--SECCIÓN DE LOS ALIMENTOS -->
 <section id="accesorios" class="accesorios-maiajewerly">
     <div class="container">
         <div class="section-menujewerly">
-      
           <h2>ACCESORIOS</h2>
           <p >Elige el toque final que ilumina tu estilo y hazlo único.</p>
         </div>
-</section>
 
-<!--CONTAINER DE LOS ALIMENTOS-->
-<div class="category-bar" role="tablist" aria-label="Categorías de productos">
+        <div class="category-bar" role="tablist" aria-label="Categorías de productos">
         <button class="category-pill is-active" type="button" data-category="todos" role="tab" aria-selected="true">
           <i class="fa-solid fa-" aria-hidden="true"></i> Todos
         </button>
         <button class="category-pill" type="button" data-category="Relojes" role="tab" aria-selected="false">
           <i class="fa-solid fa-clock" aria-hidden="true"></i> Relojes
         </button>
-        <button class="category-pill" type="button" data-category="Conjuntos de alta joyería" role="tab" aria-selected="false">
+        <button class="category-pill" type="button" data-category="Alta Joyería" role="tab" aria-selected="false">
           <i class="fa-solid fa-gem" aria-hidden="true"></i> Alta Joyería
         </button>
-        <button class="category-pill" type="button" data-category="Brazaletes y Pulseras" role="tab" aria-selected="false">
+        <button class="category-pill" type="button" data-category="Pulseras y Brazaletes" role="tab" aria-selected="false">
           <i class="fa-solid fa-ring" aria-hidden="true"></i> Brazaletes y Pulseras
         </button>
-      </div>
+        </div>
+        <div class="products-grid" id="latona-grid" aria-live="polite"></div>
+    </div>
+  </section>
 
 <!--CARRITO DE COMPRAS-->
+<button class="cart-backdrop" id="cart-latona" type="button" aria-label="Cerrar carrito" hidden></button>
+<aside class="cart-drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-title" aria-hidden="true">
+  <header class="cart-drawer__header">
+    <h2 id="cart-title">Tu carrito</h2>
+    <button class="cart-close" id="cart-close" type="button" aria-label="Cerrar carrito">
+      <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+    </button>
+  </header>
+  <div class="cart-items" id="cart-items" aria-live="polite"></div>
+  <footer class="cart-drawer__footer">
+    <p class="cart-total">Total <strong id="cart-total">$0 MXN</strong></p>
+    <button class="cart-clear" id="cart-clear" type="button" disabled>Vaciar carrito</button>
+    <button class="cart-checkout" id="cart-checkout" type="button" disabled>Registrar compra</button>
+  </footer>
+</aside>
 
 <!--PROMOCIONES-->
 
