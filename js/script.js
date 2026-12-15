@@ -158,7 +158,7 @@ const accesoriosmaiajewerly= [
       nombre: "Majesty Rectangular",
       categoria: "Relojes",
       etiqueta: "Nuevos Productos",
-      image:"img/-Reloj Majesty Rectangular.png",
+      image:"img/Reloj Majesty Rectangular.png",
       descripcion: "Tono plateado con bisel de cristales, Brazalete de eslabones",
       precio: 9800 
     },
@@ -167,8 +167,8 @@ const accesoriosmaiajewerly= [
       id: 7,
       nombre: "Conjunto Gala Rosa",
       categoria: "Alta Joyería",
-      etiqueta: "Edcición Limitada",
-      image:"img/-Reloj Majesty Rectangular.png",
+      etiqueta: "Edición Limitada",
+      image:"img/Conjunto Gala Rosa.png",
       descripcion: "Brillo cálido, ideal para ocasiones especiales.",
       precio: 7900
     },
@@ -176,7 +176,7 @@ const accesoriosmaiajewerly= [
       id: 8,
       nombre: "Gargantilla Lucero",
       categoria: "Alta Joyería",
-      etiqueta: "Edcición Limitada",
+      etiqueta: "Edición Limitada",
       image:"img/Gargantilla Lucero.png",
       descripcion: "Caída delicada y destellos suaves que iluminan escotes abiertos.",
       precio: 8400
@@ -185,7 +185,7 @@ const accesoriosmaiajewerly= [
       id: 9,
       nombre: "Aretes Largos Hojas",
       categoria: "Alta Joyería",
-      etiqueta: "Edcición Limitada",
+      etiqueta: "Edición Limitada",
       image:"img/Aretes Largos Hojas.png",
       descripcion: "Aretes largos con hojas plateadas y brillo sutil, ideales para noches de gala.",
       precio: 1650
@@ -194,7 +194,7 @@ const accesoriosmaiajewerly= [
       id: 10,
       nombre: "Dúo Imperial Maia",
       categoria: "Alta Joyería",
-      etiqueta: "Edcición Limitada",
+      etiqueta: "Edición Limitada",
       image:"img/Dúo Imperial Maia.png",
       descripcion: "Gargantilla y aretes a juego, elegantes y equilibrados.",
       precio: 6400
@@ -203,7 +203,7 @@ const accesoriosmaiajewerly= [
       id: 11,
       nombre: "Collar Bruma de Oro",
       categoria: "Alta Joyería",
-      etiqueta: "Edcición Limitada",
+      etiqueta: "Edición Limitada",
       image:"img/Collar Bruma de Oro.png",
       descripcion: "Cadena delicada con un punto de luz central que realza conjuntos sencillos.",
       precio: 1000
@@ -212,7 +212,7 @@ const accesoriosmaiajewerly= [
       id: 12,
       nombre: "Par Eclipse",
       categoria: "Alta Joyería",
-      etiqueta: "Edcición Limitada",
+      etiqueta: "Edición Limitada",
       image:"img/Par Eclipse.png",
       descripcion: "Aretes exclusivos, destellos brillantes y broche firme para momentos especiales.",
       precio: 3850
@@ -322,8 +322,8 @@ function renderizarProductos(categoria) {
 
   gridProductos.innerHTML = productosFiltrados
     .map((producto) => {
-      // Usa la imagen personalizada de tu carpeta o una por defecto si aún no la asignas
-      const rutaImagen = producto.image || "img/remolacha_hamburger.jpg";
+      // Usa una imagen de joyería si el producto no tiene una asignada.
+      const rutaImagen = producto.image || "img/Brazalete Amour.png";
 
 
       return `
@@ -407,7 +407,7 @@ function agregarAlCarrito(idProducto) {
   } else {
     carrito.push({
       ...producto,
-      image: producto.image || "img/remolacha_hamburger.jpg",
+      image: producto.image || "img/Brazalete Amour.png",
       cantidad: 1
     });
   }
