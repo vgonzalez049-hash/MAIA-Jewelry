@@ -158,7 +158,7 @@ const accesoriosmaiajewerly= [
       nombre: "Majesty Rectangular",
       categoria: "Relojes",
       etiqueta: "Nuevos Productos",
-      image:"img/reloj-majesty-rectangular.png",
+      image:"img/Majesty Rectangular.png",
       descripcion: "Tono plateado con bisel de cristales, Brazalete de eslabones",
       precio: 9800 
     },
@@ -204,7 +204,7 @@ const accesoriosmaiajewerly= [
       nombre: "Collar Bruma de Oro",
       categoria: "Alta Joyería",
       etiqueta: "Edición Limitada",
-      image:"img/collar-bruma-de-oro.png",
+      image:"img/Collar Bruma Oro.png",
       descripcion: "Cadena delicada con un punto de luz central que realza conjuntos sencillos.",
       precio: 1000
     },
