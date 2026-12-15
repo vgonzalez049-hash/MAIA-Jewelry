@@ -112,7 +112,7 @@ const accesoriosmaiajewerly= [
       id: 1,
       nombre: "Reloj Maia Aurelia Doré",
       categoria: "Relojes",
-      image:"img/Reloj Maia Aurelia Doré.png",
+      image:"img/reloj-maia-aurelia-dore.png",
       etiqueta: "Nuevos Productos",
       descripcion: "Acabado en tono dorado, Brazalete de malla con cristales",
       precio: 9500
@@ -121,7 +121,7 @@ const accesoriosmaiajewerly= [
       id: 2,
       nombre: "Maia Lumière Bangle",
       categoria: "Relojes",
-      image:"img/Lumière Bangle.png",
+      image:"img/lumiere-bangle.png",
       etiqueta: "Nuevos Productos",
       descripcion: "Movimiento de cuarzo, Acabado en tono plateado, Brazalete rígido escultural con pavé de cristales.",
       precio: 10200
@@ -131,7 +131,7 @@ const accesoriosmaiajewerly= [
       nombre: "Étoile Bicolor",
       categoria: "Relojes",
       etiqueta: "Nuevos Productos",
-      image:"img/Étoile Bicolor.png",
+      image:"img/etoile-bicolor.png",
       descripcion: "Acero y tono oro rosa, Bisel y eslabones con cristales talla baguette",
       precio: 11500 
     },
@@ -140,7 +140,7 @@ const accesoriosmaiajewerly= [
       nombre: "Céleste Oval",
       categoria: "Relojes",
       etiqueta: "Nuevos Productos",
-      image:"img/Céleste Oval.png",
+      image:"img/celeste-oval.png",
       descripcion: "Tono plateado, Brazalete con cristales en tonos azul y lila",
       precio: 10800 
     },
@@ -149,7 +149,7 @@ const accesoriosmaiajewerly= [
       nombre: "Borgoña Royal",
       categoria: "Relojes",
       etiqueta: "Nuevos Productos",
-      image:"img/Borgoña Royal.png",
+      image:"img/borgona-royal.png",
       descripcion: "Caja octogonal en oro rosa con doble halo de cristales, Correa de piel vino",
       precio: 12000 
     },
@@ -158,7 +158,7 @@ const accesoriosmaiajewerly= [
       nombre: "Majesty Rectangular",
       categoria: "Relojes",
       etiqueta: "Nuevos Productos",
-      image:"img/Reloj Majesty Rectangular.png",
+      image:"img/reloj-majesty-rectangular.png",
       descripcion: "Tono plateado con bisel de cristales, Brazalete de eslabones",
       precio: 9800 
     },
@@ -195,7 +195,7 @@ const accesoriosmaiajewerly= [
       nombre: "Dúo Imperial Maia",
       categoria: "Alta Joyería",
       etiqueta: "Edición Limitada",
-      image:"img/Dúo Imperial Maia.png",
+      image:"img/duo-imperial-maia.png",
       descripcion: "Gargantilla y aretes a juego, elegantes y equilibrados.",
       precio: 6400
     },
@@ -204,7 +204,7 @@ const accesoriosmaiajewerly= [
       nombre: "Collar Bruma de Oro",
       categoria: "Alta Joyería",
       etiqueta: "Edición Limitada",
-      image:"img/Collar Bruma de Oro.png",
+      image:"img/collar-bruma-de-oro.png",
       descripcion: "Cadena delicada con un punto de luz central que realza conjuntos sencillos.",
       precio: 1000
     },
